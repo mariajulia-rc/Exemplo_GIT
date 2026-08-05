@@ -1,3 +1,3 @@
 1.Inimigos
 2.Coletaveis
-3.Power ups
+3.Power upss
